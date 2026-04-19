@@ -9,7 +9,7 @@
 1. Compile:
 
 ```bash
-g++ macro_pass2.cpp -o macro2
+g++ SeconPassOfMacro.cpp -o macro2
 ```
 
 2. Run:
@@ -23,7 +23,7 @@ g++ macro_pass2.cpp -o macro2
 ### 🔹 Python Version
 
 ```bash
-python macro_pass2.py
+python SeconPassOfMacro.py
 ```
 
 ---

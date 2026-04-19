@@ -9,7 +9,7 @@
 1. Compile:
 
 ```bash
-g++ macro_pass1.cpp -o macro
+g++ FirstPassMacro.cpp -o macro
 ```
 
 2. Run:
@@ -23,7 +23,7 @@ g++ macro_pass1.cpp -o macro
 ### 🔹 Python Version
 
 ```bash
-python macro_pass1.py
+python FirstPassMacro.py
 ```
 
 ---

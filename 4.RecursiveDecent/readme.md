@@ -9,7 +9,7 @@
 1. Compile:
 
 ```bash id="c1h2">
-gcc rdp.c -o rdp
+gcc RecursiveDecent.c -o rdp
 ```
 
 2. Run:
@@ -23,7 +23,7 @@ gcc rdp.c -o rdp
 ### 🔹 Python Version
 
 ```bash id="p1h2">
-python rdp.py
+python RecursiveDecent.py
 ```
 
 ---

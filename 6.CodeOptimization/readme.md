@@ -9,7 +9,7 @@
 1. Compile:
 
 ```bash
-g++ optimize.cpp -o optimize
+g++ CodeOptimization.cpp -o optimize
 ```
 
 2. Run:
@@ -23,7 +23,7 @@ g++ optimize.cpp -o optimize
 ### 🔹 Python Version
 
 ```bash
-python optimize.py
+python CodeOptimization.py
 ```
 
 ---

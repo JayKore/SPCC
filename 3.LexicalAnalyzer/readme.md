@@ -27,7 +27,7 @@ gcc lex.yy.c y.tab.c -ll -ly
 ## 🔹 Python Version (Simulation)
 
 ```bash
-python lex_yacc_sim.py
+python LexerParser.py
 ```
 
 ---

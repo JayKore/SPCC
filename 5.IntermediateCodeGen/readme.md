@@ -9,7 +9,7 @@
 1. Compile:
 
 ```bash
-gcc icg.c -o icg
+gcc IntermediateCodeGen.c -o icg
 ```
 
 2. Run:
@@ -23,7 +23,7 @@ gcc icg.c -o icg
 ### 🔹 Python Version
 
 ```bash
-python icg.py
+python IntermediateCodeGen.py
 ```
 
 ---
